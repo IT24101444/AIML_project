@@ -17,7 +17,10 @@ public class ChildRecord {
 
     private LocalDate dob;
 
+    @Column(nullable = false, length = 100)
     private String name;
 
+    @Column(nullable = false, length = 10)
     private String gender;
+
 }

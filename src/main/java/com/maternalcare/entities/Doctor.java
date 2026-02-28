@@ -18,6 +18,7 @@ public class Doctor {
     private String specialization;
 
     @OneToOne
-    @JoinColumn(name = "eld", insertable = false, updatable = false)
+    @MapsId
+    @JoinColumn(name = "eld")
     private HealthCareWorker healthCareWorker;
 }

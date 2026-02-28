@@ -14,7 +14,7 @@ public class HealthCareWorker {
     @GeneratedValue(strategy = GenerationType.IDENTITY)
     private Integer id;
 
-    private Integer eld;
+
 
     private String workplace;
 

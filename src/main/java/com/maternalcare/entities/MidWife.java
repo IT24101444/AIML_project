@@ -16,6 +16,7 @@ public class MidWife {
     private String assignedArea;
 
     @OneToOne
-    @JoinColumn(name = "eld", insertable = false, updatable = false)
+    @MapsId
+    @JoinColumn(name = "eld")
     private HealthCareWorker healthCareWorker;
 }

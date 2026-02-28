@@ -15,10 +15,13 @@ public class Alert {
     @GeneratedValue(strategy = GenerationType.IDENTITY)
     private Integer alertId;
 
-    private LocalDateTime timeStamp;
+    @Column(nullable = false, updatable = false)
+    private LocalDateTime timeStamp = LocalDateTime.now();
 
+    @Column(length = 50)
     private String type;
 
+    @Column(length = 500)
     private String message;
 
     @ManyToOne

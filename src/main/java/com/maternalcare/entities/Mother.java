@@ -15,8 +15,10 @@ public class Mother {
     @GeneratedValue(strategy = GenerationType.IDENTITY)
     private Integer id;
 
+    @Column(nullable = false)
     private String pregnacyStatus;
 
+    @Column(nullable = false)
     private String bloodGroup;
 
     private LocalDate expcDueDate;
@@ -25,7 +27,5 @@ public class Mother {
     @JoinColumn(name = "rId")
     private HealthRecord healthRecord;
 
-    @ManyToOne
-    @JoinColumn(name = "aId")
-    private Appointment appointment;
+
 }

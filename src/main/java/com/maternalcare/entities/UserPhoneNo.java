@@ -13,7 +13,7 @@ public class UserPhoneNo {
     @Id
     private Integer id;
 
-    private Integer phoneNumber;
+    private String phoneNumber;
 
     @OneToOne
     @JoinColumn(name = "id", insertable = false, updatable = false)

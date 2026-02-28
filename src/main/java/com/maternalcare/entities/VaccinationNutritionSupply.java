@@ -15,7 +15,7 @@ public class VaccinationNutritionSupply {
     @GeneratedValue(strategy = GenerationType.IDENTITY)
     private Integer itemId;
 
-    private Integer stock;
+
 
     private LocalDate exDate;
 
@@ -26,4 +26,7 @@ public class VaccinationNutritionSupply {
     @ManyToOne
     @JoinColumn(name = "eld")
     private Doctor doctor;
+
+    @Column(nullable = false)
+    private Integer stock;  // teammate should validate stock >= 0 in service
 }

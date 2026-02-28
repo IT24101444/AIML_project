@@ -15,8 +15,10 @@ public class Appointment {
     @GeneratedValue(strategy = GenerationType.IDENTITY)
     private Integer aId;
 
+    @Column(nullable = false)
     private String status;
 
+    @Column(nullable = false)
     private LocalDate scheduleDate;
 
     private String purpose;
@@ -24,4 +26,8 @@ public class Appointment {
     @ManyToOne
     @JoinColumn(name = "eld")
     private Doctor doctor;
+
+    @ManyToOne
+    @JoinColumn(name = "motherId")
+    private Mother mother;
 }

@@ -21,5 +21,6 @@ public class HealthRecord {
 
     private Float height;
 
+    @Column(length = 500)
     private String symptoms;
 }
