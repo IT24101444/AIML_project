@@ -5,7 +5,6 @@ import lombok.Data;
 import lombok.NoArgsConstructor;
 
 @Entity
-//TODO: managers*
 @Table(name = "manages")
 @Data
 @NoArgsConstructor

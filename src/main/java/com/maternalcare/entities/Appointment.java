@@ -6,7 +6,6 @@ import lombok.NoArgsConstructor;
 import java.time.LocalDate;
 
 @Entity
-// TODO: pluralize table names
 @Table(name = "appointment")
 @Data
 @NoArgsConstructor
