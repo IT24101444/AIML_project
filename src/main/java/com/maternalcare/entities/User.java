@@ -17,13 +17,14 @@ public class User {
     private Integer id;
 
     @Column(nullable = false,length = 100)
-
     private String name;
 
     @Column(nullable = false, unique = true ,length = 150)
-
     private String email;
 
     @Column(unique = true)
     private String phoneNumber;
+
+    @OneToOne(mappedBy = "user")
+    private Mother mother;
 }

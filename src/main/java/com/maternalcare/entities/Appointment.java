@@ -4,6 +4,7 @@ import jakarta.persistence.*;
 import lombok.Data;
 import lombok.NoArgsConstructor;
 import java.time.LocalDate;
+import java.time.LocalDateTime;
 
 @Entity
 @Table(name = "appointment")
@@ -19,7 +20,7 @@ public class Appointment {
     private String status;
 
     @Column(nullable = false)
-    private LocalDate scheduleDate;
+    private LocalDateTime scheduleDate;
 
     private String purpose;
 
