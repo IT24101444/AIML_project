@@ -4,6 +4,8 @@ import jakarta.persistence.*;
 import lombok.Data;
 import lombok.NoArgsConstructor;
 
+//TODO: remove intermediate tables
+
 @Entity
 @Table(name = "views")
 @Data
