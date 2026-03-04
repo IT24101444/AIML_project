@@ -1,21 +1,17 @@
-import React from 'react'
-import { BrowserRouter, Routes, Route, Navigate } from 'react-router-dom'
-import MotherDashboard from './components/MotherDashboard'
-import BookAppointments from './components/BookAppointments'
-import './App.css'
+import { BrowserRouter, Routes, Route } from 'react-router-dom';
+import LandingPage from './components/LandingPage';
+import LoginPage from './components/LoginPage';
+import './App.css';
 
 function App() {
   return (
     <BrowserRouter>
       <Routes>
-        <Route path="/api/v1/motherDashborad" element={<MotherDashboard />} />
-        <Route path="/api/v1/bookAppointment" element={<BookAppointments />} />
-        {/* Redirect root to dashboard */}
-        <Route path="*" element={<Navigate to="/api/v1/motherDashborad" replace />} />
+        <Route path="/" element={<LandingPage />} />
+        <Route path="/login" element={<LoginPage />} />
       </Routes>
     </BrowserRouter>
-  )
+  );
 }
 
-export default App
-
+export default App;

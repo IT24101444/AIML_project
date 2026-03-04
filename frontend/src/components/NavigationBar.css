@@ -1,0 +1,104 @@
+/* NavigationBar.css */
+.navbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background-color: #00b8a9;
+  padding: 0 32px;
+  height: 56px;
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.15);
+}
+
+.navbar-logo {
+  display: flex;
+  align-items: center;
+}
+
+.navbar-logo-icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.navbar-links {
+  display: flex;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  gap: 32px;
+  flex: 1;
+  justify-content: center;
+}
+
+.navbar-links li {
+  position: relative;
+}
+
+.navbar-links li a {
+  color: white;
+  text-decoration: none;
+  font-size: 14px;
+  font-weight: 500;
+  letter-spacing: 0.3px;
+  transition: opacity 0.2s;
+}
+
+.navbar-links li a:hover {
+  opacity: 0.8;
+}
+
+.dropdown-parent {
+  position: relative;
+}
+
+.dropdown-menu {
+  position: absolute;
+  top: 100%;
+  left: 0;
+  background: white;
+  border-radius: 6px;
+  box-shadow: 0 4px 16px rgba(0,0,0,0.12);
+  list-style: none;
+  padding: 8px 0;
+  min-width: 140px;
+  z-index: 999;
+}
+
+.dropdown-menu li a {
+  color: #333 !important;
+  display: block;
+  padding: 8px 16px;
+  font-size: 13px !important;
+  font-weight: 400 !important;
+}
+
+.dropdown-menu li a:hover {
+  background: #f0fdfb;
+  color: #00b8a9 !important;
+  opacity: 1 !important;
+}
+
+.navbar-actions {
+  display: flex;
+  align-items: center;
+}
+
+.btn-login {
+  background: white;
+  color: #00b8a9;
+  border: 1.5px solid white;
+  border-radius: 4px;
+  padding: 5px 18px;
+  font-size: 13px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.2s;
+}
+
+.btn-login:hover {
+  background: transparent;
+  color: white;
+}

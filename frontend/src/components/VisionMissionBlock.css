@@ -1,0 +1,47 @@
+/* VisionMissionBlock.css */
+.vision-mission-block {
+    position: relative;
+    background: linear-gradient(135deg, #1a6264 0%, #147b7d 30%, #1d5e6e 60%, #0f3e52 100%);
+    padding: 0;
+    overflow: hidden;
+    min-height: 260px;
+}
+
+.vm-overlay {
+    position: relative;
+    z-index: 1;
+    padding: 48px 60px;
+}
+
+.vm-content {
+    max-width: 820px;
+    margin: 0 auto;
+}
+
+.vm-section {
+    margin-bottom: 28px;
+}
+
+.vm-section:last-child {
+    margin-bottom: 0;
+}
+
+.vm-title {
+    color: white;
+    font-size: 24px;
+    font-weight: 700;
+    margin: 0 0 10px 0;
+    text-align: center;
+}
+
+.vm-mission {
+    font-style: italic;
+}
+
+.vm-text {
+    color: rgba(255, 255, 255, 0.85);
+    font-size: 14px;
+    line-height: 1.75;
+    margin: 0;
+    text-align: center;
+}

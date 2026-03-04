@@ -1,0 +1,48 @@
+/* WelcomeBlock.css */
+.welcome-block {
+    background: #ffffff;
+    padding: 48px 48px;
+}
+
+.welcome-content {
+    display: flex;
+    align-items: flex-start;
+    gap: 28px;
+    max-width: 860px;
+    margin: 0 auto;
+}
+
+.welcome-logo-area {
+    flex-shrink: 0;
+}
+
+.welcome-logo-icon {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.welcome-text {
+    flex: 1;
+}
+
+.welcome-heading {
+    color: #00b8a9;
+    font-size: 28px;
+    font-weight: 700;
+    margin: 0 0 4px 0;
+}
+
+.welcome-subheading {
+    color: #333;
+    font-size: 16px;
+    font-weight: 600;
+    margin: 0 0 12px 0;
+}
+
+.welcome-description {
+    color: #555;
+    font-size: 14px;
+    line-height: 1.7;
+    margin: 0;
+}
