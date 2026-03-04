@@ -120,7 +120,7 @@ const DoctorDashboard = () => {
                 <div className="nav-item">
                     <BarChart /> Analytics
                 </div>
-                <div className="nav-item">
+                <div className="nav-item" onClick={() => navigate('/api/v1/createMidwife')}>
                     <Users /> Manage midwifes
                 </div>
             </div>

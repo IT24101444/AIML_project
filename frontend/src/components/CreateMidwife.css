@@ -1,0 +1,113 @@
+/* CreateMidwife.css */
+.create-midwife-container {
+    display: flex;
+    min-height: 100vh;
+    width: 100vw;
+    background-color: #ffffff;
+    font-family: 'Inter', sans-serif;
+    color: #333;
+}
+
+.create-main-content {
+    flex: 1;
+    padding: 4rem;
+    max-width: 800px;
+}
+
+.create-header {
+    margin-bottom: 2rem;
+}
+
+.create-header h1 {
+    font-size: 36px;
+    font-weight: 800;
+    color: #1ba5aa;
+    margin: 0;
+}
+
+.create-details-title {
+    font-size: 20px;
+    font-weight: 500;
+    margin-bottom: 2.5rem;
+    color: #000;
+}
+
+.create-form {
+    display: flex;
+    flex-direction: column;
+}
+
+.form-row {
+    display: flex;
+    gap: 2rem;
+    margin-bottom: 1.5rem;
+}
+
+.form-group-half {
+    flex: 1;
+}
+
+.form-group-full {
+    width: 100%;
+    max-width: 400px;
+    margin-bottom: 1.5rem;
+}
+
+.create-form label {
+    display: block;
+    font-size: 13px;
+    color: #555;
+    margin-bottom: 8px;
+    font-weight: 500;
+}
+
+.create-form input {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #e0e0e0;
+    border-radius: 6px;
+    background-color: #fff;
+    font-size: 14px;
+    box-sizing: border-box;
+}
+
+.create-form input:focus {
+    outline: 1px solid #1ba5aa;
+    border-color: #1ba5aa;
+}
+
+.create-btn {
+    background-color: #333;
+    color: #fff;
+    border: none;
+    border-radius: 6px;
+    padding: 14px 24px;
+    font-size: 14px;
+    font-weight: 600;
+    cursor: pointer;
+    margin-top: 1rem;
+    width: 100%;
+    max-width: 400px;
+    transition: opacity 0.2s;
+}
+
+.create-btn:hover {
+    opacity: 0.9;
+}
+
+.create-btn:disabled {
+    opacity: 0.5;
+    cursor: not-allowed;
+}
+
+.create-bg-shape {
+    flex: 1;
+    background-color: #8bbdc2;
+    border-top-left-radius: 15vw;
+}
+
+.success-callout {
+    color: #1ba5aa;
+    font-weight: bold;
+    margin-top: 1rem;
+}
