@@ -34,6 +34,11 @@ public class AppointmentController {
         return appointmentService.getUpcomingAppointmentsByMotherId(motherId);
     }
 
+    @GetMapping("/doctor/{doctorId}/upcoming")
+    public List<Appointment> getUpcomingAppointmentsByDoctorId(@PathVariable Integer doctorId) {
+        return appointmentService.getUpcomingAppointmentsByDoctorId(doctorId);
+    }
+
     @GetMapping("/mother/{motherId}/past")
     public List<Appointment> getPastAppointmentsByMotherId(@PathVariable Integer motherId) {
         return appointmentService.getPastAppointmentsByMotherId(motherId);

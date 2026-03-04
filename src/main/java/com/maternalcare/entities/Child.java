@@ -3,6 +3,7 @@ package com.maternalcare.entities;
 import jakarta.persistence.*;
 import lombok.Data;
 import lombok.NoArgsConstructor;
+import com.fasterxml.jackson.annotation.JsonIgnore;
 
 @Entity
 @Table(name = "child")
@@ -24,5 +25,6 @@ public class Child {
 
     @ManyToOne
     @JoinColumn(name = "motherId")
+    @JsonIgnore
     private Mother mother;
 }

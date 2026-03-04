@@ -19,4 +19,9 @@ public class DoctorController {
     public List<Doctor> getAllDoctors() {
         return doctorRepository.findAll();
     }
+
+    @GetMapping("/{id}")
+    public Doctor getDoctorById(@PathVariable Integer id) {
+        return doctorRepository.findById(id).orElseThrow(() -> new RuntimeException("Doctor not found"));
+    }
 }

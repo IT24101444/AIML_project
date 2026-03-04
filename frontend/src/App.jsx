@@ -2,6 +2,8 @@ import React from 'react'
 import { BrowserRouter, Routes, Route, Navigate } from 'react-router-dom'
 import MotherDashboard from './components/MotherDashboard'
 import BookAppointments from './components/BookAppointments'
+import ChildDashboard from './components/ChildDashboard'
+import DoctorDashboard from './components/DoctorDashboard'
 import './App.css'
 
 function App() {
@@ -10,6 +12,8 @@ function App() {
       <Routes>
         <Route path="/api/v1/motherDashborad" element={<MotherDashboard />} />
         <Route path="/api/v1/bookAppointment" element={<BookAppointments />} />
+        <Route path="/api/v1/childDashboard" element={<ChildDashboard />} />
+        <Route path="/api/v1/doctorDashboard" element={<DoctorDashboard />} />
         {/* Redirect root to dashboard */}
         <Route path="*" element={<Navigate to="/api/v1/motherDashborad" replace />} />
       </Routes>

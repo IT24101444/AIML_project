@@ -31,6 +31,10 @@ public class AppointmentServicesImpl implements AppointmentServices {
         return appointmentRepository.findUpcomingByMotherId(motherId, LocalDateTime.now());
     }
 
+    public List<Appointment> getUpcomingAppointmentsByDoctorId(Integer doctorId) {
+        return appointmentRepository.findUpcomingByDoctorId(doctorId, LocalDateTime.now());
+    }
+
     public List<Appointment> getPastAppointmentsByMotherId(Integer motherId) {
         return appointmentRepository.findPastByMotherId(motherId, LocalDateTime.now());
     }

@@ -10,6 +10,7 @@ public interface AppointmentServices {
     public Appointment getAppointmentById(Integer id);
     public List<Appointment> getAppointmentsByMotherId(Integer motherId);
     public List<Appointment> getUpcomingAppointmentsByMotherId(Integer motherId);
+    public List<Appointment> getUpcomingAppointmentsByDoctorId(Integer doctorId);
     public List<Appointment> getPastAppointmentsByMotherId(Integer motherId);
     public Appointment createAppointment(Appointment appointment);
     public Appointment updateAppointment(Integer id, Appointment appointmentDetails);
