@@ -111,11 +111,14 @@ const ChildDashboard = () => {
                 <div className="nav-item active">
                     <LayoutDashboard /> Dashboard
                 </div>
-                <div className="nav-item">
+                <div className="nav-item" onClick={() => navigate('/api/v1/childFeedingDetails')}>
                     <Apple /> Nutrition Guidance
                 </div>
                 <div className="nav-item">
                     <Syringe /> Vaccination Scheduler
+                </div>
+                <div className="nav-item" onClick={() => navigate('/api/v1/viewFoodlog')}>
+                    <Apple /> View Foodlog
                 </div>
             </div>
 

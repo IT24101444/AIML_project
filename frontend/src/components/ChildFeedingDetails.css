@@ -1,0 +1,160 @@
+/* ChildFeedingDetails.css */
+.child-feeding-container {
+    display: flex;
+    min-height: 100vh;
+    width: 100vw;
+    background-color: #ffffff;
+    font-family: 'Inter', sans-serif;
+    color: #333;
+}
+
+.feeding-main-content {
+    flex: 1;
+    padding: 3rem 4rem;
+    max-width: 800px;
+}
+
+.feeding-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 1rem;
+}
+
+.feeding-header h1 {
+    font-size: 28px;
+    font-weight: 700;
+    margin: 0;
+}
+
+.feeding-header-icons {
+    display: flex;
+    gap: 16px;
+    align-items: center;
+}
+
+.divider {
+    height: 2px;
+    background-color: #1ba5aa;
+    margin-bottom: 2rem;
+    width: 100%;
+}
+
+.details-header {
+    font-size: 20px;
+    font-weight: bold;
+    margin-bottom: 1.2rem;
+}
+
+.feeding-form {
+    display: flex;
+    flex-direction: column;
+}
+
+.form-group-label {
+    font-size: 13px;
+    color: #555;
+    margin-bottom: 8px;
+    font-weight: 500;
+    display: block;
+}
+
+.top-inputs {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    gap: 1.5rem;
+    margin-bottom: 2rem;
+}
+
+.custom-input {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #e0e0e0;
+    border-radius: 6px;
+    box-sizing: border-box;
+    font-size: 14px;
+}
+
+.custom-input:focus {
+    outline: 1px solid #1ba5aa;
+}
+
+.checkbox-group-title {
+    font-size: 13px;
+    color: #555;
+    margin-top: 1rem;
+    margin-bottom: 8px;
+    font-weight: 500;
+}
+
+.checkbox-list {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    margin-bottom: 1rem;
+}
+
+.checkbox-item {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    font-size: 13px;
+    color: #333;
+}
+
+.checkbox-item input[type="checkbox"] {
+    width: 16px;
+    height: 16px;
+    cursor: pointer;
+}
+
+.other-input {
+    width: 100%;
+    max-width: 250px;
+    padding: 8px;
+    border: 1px solid #e0e0e0;
+    border-radius: 6px;
+    margin-top: 8px;
+    margin-left: 26px;
+}
+
+.notes-input {
+    width: 100%;
+    max-width: 400px;
+    min-height: 80px;
+    padding: 10px;
+    border: 1px solid #e0e0e0;
+    border-radius: 6px;
+    margin-top: 8px;
+    resize: vertical;
+}
+
+.submit-btn {
+    background-color: #c0dede;
+    color: #333;
+    border: none;
+    border-radius: 20px;
+    padding: 10px 40px;
+    font-size: 14px;
+    font-weight: 600;
+    cursor: pointer;
+    margin-top: 2rem;
+    align-self: flex-start;
+    transition: opacity 0.2s;
+    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
+}
+
+.submit-btn:hover {
+    background-color: #a4cece;
+}
+
+.submit-btn:disabled {
+    opacity: 0.6;
+    cursor: not-allowed;
+}
+
+.success-message {
+    color: #1ba5aa;
+    font-weight: bold;
+    margin-top: 1rem;
+}
