@@ -19,6 +19,8 @@ public class DataSeeder {
     private final DoctorRepository doctorRepository;
     private final HealthCareWorkerRepository hcwRepository;
     private final AppointmentRepository appointmentRepository;
+    private final ChildRepository childRepository;
+    private final ChildRecordRepository childRecordRepository;
 
     @PostConstruct
     @Transactional
@@ -61,6 +63,23 @@ public class DataSeeder {
             a1.setPurpose("Checkup");
             a1.setScheduleDate(LocalDateTime.now().plusDays(2));
             appointmentRepository.save(a1);
+        }
+
+        if (childRepository.count() == 0) {
+            Mother m1 = motherRepository.findAll().stream().findFirst().orElse(null);
+            
+            if (m1 != null) {
+                ChildRecord cr1 = new ChildRecord();
+                cr1.setName("Sarah Connor JR");
+                cr1.setGender("Female");
+                cr1.setDob(LocalDate.of(2022, 5, 10));
+                childRecordRepository.save(cr1);
+
+                Child c1 = new Child();
+                c1.setMother(m1);
+                c1.setChildRecord(cr1);
+                childRepository.save(c1);
+            }
         }
     }
 }

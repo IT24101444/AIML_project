@@ -26,6 +26,11 @@ public class User {
     @Column(unique = true)
     private String phoneNumber;
 
+    private String password;
+    private String nic;
+    private String dob;
+    private String address;
+
     @OneToOne(mappedBy = "user")
     @JsonIgnore
     private Mother mother;

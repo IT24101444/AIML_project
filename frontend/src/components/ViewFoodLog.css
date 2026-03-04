@@ -1,0 +1,172 @@
+/* ViewFoodLog.css */
+.view-foodlog-container {
+    display: flex;
+    min-height: 100vh;
+    width: 100vw;
+    background-color: #ffffff;
+    font-family: 'Inter', sans-serif;
+    color: #333;
+}
+
+.foodlog-main-content {
+    flex: 1;
+    padding: 3rem 4rem;
+    max-width: 1000px;
+}
+
+.foodlog-header h1 {
+    font-size: 32px;
+    font-weight: 700;
+    color: #12828b;
+    margin: 0;
+    margin-bottom: 0.5rem;
+}
+
+.divider {
+    height: 2px;
+    background-color: #1ba5aa;
+    margin-bottom: 2rem;
+    width: 100%;
+}
+
+.section-title {
+    font-size: 22px;
+    font-weight: 500;
+    margin-bottom: 1.5rem;
+    display: flex;
+    align-items: center;
+}
+
+.section-title::after {
+    content: "";
+    flex: 1;
+    height: 2px;
+    background-color: #1ba5aa;
+    margin-left: 1rem;
+}
+
+.date-picker-area {
+    margin-bottom: 3rem;
+}
+
+.date-picker-area label {
+    display: block;
+    font-size: 14px;
+    color: #555;
+    margin-bottom: 8px;
+}
+
+.date-input-styled {
+    padding: 10px 14px;
+    border: 1px solid #c0c0c0;
+    border-radius: 8px;
+    font-size: 15px;
+    outline: none;
+    font-family: inherit;
+    color: #333;
+}
+
+.date-input-styled:focus {
+    border-color: #1ba5aa;
+    outline: 1px solid #1ba5aa;
+}
+
+/* Table Styles */
+.foodlog-table-wrapper {
+    overflow-x: auto;
+    margin-top: 1rem;
+}
+
+.foodlog-table {
+    width: 100%;
+    border-collapse: separate;
+    border-spacing: 0 12px;
+}
+
+.foodlog-table th {
+    background-color: #12828b;
+    color: white;
+    padding: 10px 16px;
+    text-align: left;
+    font-weight: 600;
+    font-size: 14px;
+}
+
+.foodlog-table th:first-child {
+    border-top-left-radius: 12px;
+    border-bottom-left-radius: 12px;
+}
+
+.foodlog-table th:last-child {
+    border-top-right-radius: 12px;
+    border-bottom-right-radius: 12px;
+}
+
+.foodlog-table td {
+    padding: 16px;
+    background-color: #fff;
+    vertical-align: top;
+    border-top: 1px solid #eee;
+    border-bottom: 1px solid #eee;
+}
+
+.foodlog-table tbody tr {
+    transition: box-shadow 0.2s;
+}
+
+.foodlog-table tbody tr:hover {
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+}
+
+.foodlog-table td:first-child {
+    border-left: 1px solid #eee;
+    border-top-left-radius: 8px;
+    border-bottom-left-radius: 8px;
+}
+
+.foodlog-table td:last-child {
+    border-right: 1px solid #eee;
+    border-top-right-radius: 8px;
+    border-bottom-right-radius: 8px;
+    display: flex;
+    gap: 8px;
+}
+
+.date-time-cell {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+    font-size: 13px;
+    color: #555;
+}
+
+.bold-text {
+    font-weight: 600;
+    color: #333;
+    font-size: 14px;
+}
+
+.action-btn {
+    background-color: #d7ebeb;
+    border: none;
+    border-radius: 15px;
+    padding: 6px 16px;
+    font-size: 13px;
+    font-weight: 600;
+    cursor: pointer;
+    color: #333;
+    transition: all 0.2s;
+}
+
+.action-btn:hover {
+    background-color: #b5dbdb;
+}
+
+.empty-state {
+    text-align: center;
+    padding: 3rem;
+    color: #777;
+    font-style: italic;
+    background-color: #f9f9f9;
+    border-radius: 8px;
+}

@@ -14,6 +14,8 @@ public class MidWife {
     private Integer eld;
 
     private String assignedArea;
+    private String licenseNo;
+    private String gnDivision;
 
     @OneToOne
     @MapsId

@@ -20,4 +20,7 @@ public interface AppointmentRepository extends JpaRepository<Appointment, Intege
 
     @Query("SELECT a FROM Appointment a WHERE a.mother.id = :motherId AND a.scheduleDate < :now OR a.status = 'MISSED' ORDER BY a.scheduleDate DESC")
     List<Appointment> findPastByMotherId(@Param("motherId") Integer motherId, @Param("now") LocalDateTime now);
+
+    @Query("SELECT a FROM Appointment a WHERE a.doctor.eld = :doctorId AND a.scheduleDate >= :now ORDER BY a.scheduleDate ASC")
+    List<Appointment> findUpcomingByDoctorId(@Param("doctorId") Integer doctorId, @Param("now") LocalDateTime now);
 }
