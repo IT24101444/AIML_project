@@ -3,6 +3,7 @@ package com.maternalcare.entities;
 import jakarta.persistence.*;
 import lombok.Data;
 import lombok.NoArgsConstructor;
+import com.fasterxml.jackson.annotation.JsonIgnore;
 
 @Entity
 @Table(name = "users")
@@ -26,5 +27,6 @@ public class User {
     private String phoneNumber;
 
     @OneToOne(mappedBy = "user")
+    @JsonIgnore
     private Mother mother;
 }

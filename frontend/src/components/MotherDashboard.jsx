@@ -1,5 +1,6 @@
 import React, { useState, useEffect } from 'react';
 import axios from 'axios';
+import { useNavigate } from 'react-router-dom';
 import {
     User,
     LayoutDashboard,
@@ -15,6 +16,7 @@ import {
 import './MotherDashboard.css';
 
 const MotherDashboard = () => {
+    const navigate = useNavigate();
     const [mother, setMother] = useState(null);
     const [upcomingAppointments, setUpcomingAppointments] = useState([]);
     const [pastAppointments, setPastAppointments] = useState([]);
@@ -138,7 +140,7 @@ const MotherDashboard = () => {
                 <div className="nav-item active">
                     <LayoutDashboard /> Dashboard
                 </div>
-                <div className="nav-item">
+                <div className="nav-item" onClick={() => navigate('/api/v1/bookAppointment')}>
                     <Calendar /> Book Appointments
                 </div>
                 <div className="nav-item">

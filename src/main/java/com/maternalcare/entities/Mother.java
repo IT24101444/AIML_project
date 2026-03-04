@@ -5,6 +5,7 @@ import lombok.Data;
 import lombok.NoArgsConstructor;
 import java.time.LocalDate;
 import java.util.List;
+import com.fasterxml.jackson.annotation.JsonIgnore;
 
 @Entity
 @Table(name = "mother")
@@ -33,9 +34,11 @@ public class Mother {
     private User user;
 
     @OneToMany(mappedBy = "mother")
+    @JsonIgnore
     private List<Appointment> appointments;
 
     @OneToMany(mappedBy = "mother")
+    @JsonIgnore
     private List<Child> children;
 
 }

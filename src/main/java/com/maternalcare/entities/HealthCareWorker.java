@@ -18,7 +18,7 @@ public class HealthCareWorker {
 
     private String workplace;
 
-    @ManyToOne
-    @JoinColumn(name = "eld", insertable = false, updatable = false)
+    @OneToOne
+    @JoinColumn(name = "user_id")
     private User user;
 }
